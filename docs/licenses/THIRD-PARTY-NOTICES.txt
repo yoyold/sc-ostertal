@@ -1,0 +1,29 @@
+Lizenzhinweise / Third-party notices – sc-ostertal.de
+=====================================================
+
+Schriftarten (selbst gehostet unter fonts/)
+-------------------------------------------
+Source Sans 3
+  Copyright 2010-2024 Adobe, with Reserved Font Name 'Source'
+  SIL Open Font License 1.1 – siehe SourceSans3-OFL.txt
+
+Playfair Display
+  Copyright 2017 The Playfair Display Project Authors
+  SIL Open Font License 1.1 – siehe PlayfairDisplay-OFL.txt
+
+JetBrains Mono
+  Copyright 2020 The JetBrains Mono Project Authors
+  SIL Open Font License 1.1 – siehe JetBrainsMono-OFL.txt
+
+Grafiken
+--------
+Schachfiguren im Partie-Viewer (img/pieces/)
+  Urheber: Cburnett (https://commons.wikimedia.org/wiki/User:Cburnett)
+  Quelle: Wikimedia Commons, z. B. https://commons.wikimedia.org/wiki/File:Chess_klt45.svg
+  Lizenz: Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)
+  – siehe CC-BY-SA-3.0.txt. Unverändert übernommen.
+
+Eingebettete Dienste (nur nach Klick)
+-------------------------------------
+Lichess Schachaufgabe des Tages – https://lichess.org
+Google Maps – https://maps.google.com

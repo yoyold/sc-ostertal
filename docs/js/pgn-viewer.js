@@ -17,14 +17,16 @@
     }
 
     // ---- Chess piece SVGs ----
-    const WK_BASE = 'https://upload.wikimedia.org/wikipedia/commons/';
+    // Self-hosted copies of the Cburnett pieces from Wikimedia Commons (CC BY-SA 3.0),
+    // so viewing a game sends no request to a third party.
+    const WK_BASE = 'img/pieces/';
     const PIECE_SVG = {
-      wK: WK_BASE+'4/42/Chess_klt45.svg', wQ: WK_BASE+'1/15/Chess_qlt45.svg',
-      wR: WK_BASE+'7/72/Chess_rlt45.svg', wB: WK_BASE+'b/b1/Chess_blt45.svg',
-      wN: WK_BASE+'7/70/Chess_nlt45.svg', wP: WK_BASE+'4/45/Chess_plt45.svg',
-      bK: WK_BASE+'f/f0/Chess_kdt45.svg', bQ: WK_BASE+'4/47/Chess_qdt45.svg',
-      bR: WK_BASE+'f/ff/Chess_rdt45.svg', bB: WK_BASE+'9/98/Chess_bdt45.svg',
-      bN: WK_BASE+'e/ef/Chess_ndt45.svg', bP: WK_BASE+'c/c7/Chess_pdt45.svg'
+      wK: WK_BASE+'Chess_klt45.svg', wQ: WK_BASE+'Chess_qlt45.svg',
+      wR: WK_BASE+'Chess_rlt45.svg', wB: WK_BASE+'Chess_blt45.svg',
+      wN: WK_BASE+'Chess_nlt45.svg', wP: WK_BASE+'Chess_plt45.svg',
+      bK: WK_BASE+'Chess_kdt45.svg', bQ: WK_BASE+'Chess_qdt45.svg',
+      bR: WK_BASE+'Chess_rdt45.svg', bB: WK_BASE+'Chess_bdt45.svg',
+      bN: WK_BASE+'Chess_ndt45.svg', bP: WK_BASE+'Chess_pdt45.svg'
     };
     const INIT_FEN = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR';
 
