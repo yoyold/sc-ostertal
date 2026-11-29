@@ -365,6 +365,8 @@ section { position: relative; z-index: 1; padding: 6rem 2rem; }
 
 /* ===== Impressum ===== */
 .impressum-content { max-width: 780px; }
+.impressum-content a { color: var(--accent-blue-light); text-decoration: none; }
+.impressum-content a:hover { color: var(--cream); text-decoration: underline; }
 
 /* ===== Chronik ===== */
 .chronik-content { max-width: 860px; }
