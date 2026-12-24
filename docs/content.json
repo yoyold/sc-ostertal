@@ -120,16 +120,16 @@
       "our_team": "SC Ostertal 1",
       "external_url": "https://ssv1921ev.de/ergebnisdienst?view=tabelle&saison=5&liga=40&typeid=22",
       "standings": [
-        {"rank": 1,  "team": "Caissa Homburg I",        "games": 4, "wins": 3, "draws": 1, "losses": 0, "mp": 11, "bp": "19.0", "our_team": false},
-        {"rank": 2,  "team": "Illingen I",              "games": 4, "wins": 3, "draws": 0, "losses": 1, "mp": 10, "bp": "19.0", "our_team": false},
-        {"rank": 3,  "team": "Eppelborn I",             "games": 4, "wins": 2, "draws": 1, "losses": 1, "mp": 9,  "bp": "17.0", "our_team": false},
-        {"rank": 4,  "team": "Riegelsberg I",           "games": 4, "wins": 2, "draws": 0, "losses": 2, "mp": 8,  "bp": "18.5", "our_team": false},
-        {"rank": 5,  "team": "SG Schwalbach/Ensdorf I", "games": 4, "wins": 2, "draws": 0, "losses": 2, "mp": 8,  "bp": "17.5", "our_team": false},
-        {"rank": 6,  "team": "Winterbach I",            "games": 4, "wins": 2, "draws": 0, "losses": 2, "mp": 8,  "bp": "17.0", "our_team": false},
-        {"rank": 7,  "team": "SF WaDi I",               "games": 4, "wins": 2, "draws": 0, "losses": 2, "mp": 8,  "bp": "15.0", "our_team": false},
-        {"rank": 8,  "team": "Saarbrücken I",           "games": 4, "wins": 2, "draws": 0, "losses": 2, "mp": 7,  "bp": "15.5", "our_team": false},
-        {"rank": 9,  "team": "Caissa Homburg II",       "games": 4, "wins": 1, "draws": 0, "losses": 3, "mp": 6,  "bp": "11.5", "our_team": false},
-        {"rank": 10, "team": "SC Ostertal 1",           "games": 4, "wins": 0, "draws": 0, "losses": 4, "mp": 4,  "bp": "10.0", "our_team": true}
+        {"rank": 1,  "team": "Caissa Homburg I",        "games": 6, "wins": 4, "draws": 1, "losses": 1, "mp": 15, "bp": "27.5", "our_team": false},
+        {"rank": 2,  "team": "Winterbach I",            "games": 6, "wins": 4, "draws": 0, "losses": 2, "mp": 14, "bp": "29.5", "our_team": false},
+        {"rank": 3,  "team": "Saarbrücken I",           "games": 6, "wins": 4, "draws": 0, "losses": 2, "mp": 13, "bp": "25.5", "our_team": false},
+        {"rank": 4,  "team": "Illingen I",              "games": 6, "wins": 3, "draws": 1, "losses": 2, "mp": 13, "bp": "25.0", "our_team": false},
+        {"rank": 5,  "team": "SF WaDi I",               "games": 6, "wins": 3, "draws": 1, "losses": 2, "mp": 13, "bp": "23.5", "our_team": false},
+        {"rank": 6,  "team": "Riegelsberg I",           "games": 6, "wins": 3, "draws": 0, "losses": 3, "mp": 12, "bp": "26.5", "our_team": false},
+        {"rank": 7,  "team": "SG Schwalbach/Ensdorf I", "games": 6, "wins": 3, "draws": 0, "losses": 3, "mp": 12, "bp": "26.0", "our_team": false},
+        {"rank": 8,  "team": "Eppelborn I",             "games": 6, "wins": 2, "draws": 2, "losses": 2, "mp": 12, "bp": "23.5", "our_team": false},
+        {"rank": 9,  "team": "Caissa Homburg II",       "games": 6, "wins": 1, "draws": 0, "losses": 5, "mp": 8,  "bp": "16.0", "our_team": false},
+        {"rank": 10, "team": "SC Ostertal 1",           "games": 6, "wins": 0, "draws": 1, "losses": 5, "mp": 7,  "bp": "17.0", "our_team": true}
       ]
     },
     {
@@ -139,12 +139,12 @@
       "our_team": "SC Ostertal II",
       "external_url": "https://ssv1921ev.de/ergebnisdienst?view=tabelle&saison=5&liga=43&typeid=22",
       "standings": [
-        {"rank": 1, "team": "Illingen II",              "games": 4, "wins": 4, "draws": 0, "losses": 0, "mp": 12, "bp": "25.5", "our_team": false},
-        {"rank": 2, "team": "Eppelborn III",            "games": 4, "wins": 4, "draws": 0, "losses": 0, "mp": 11, "bp": "24.0", "our_team": false},
-        {"rank": 3, "team": "SC Ostertal II",           "games": 4, "wins": 2, "draws": 0, "losses": 2, "mp": 7,  "bp": "18.5", "our_team": true},
-        {"rank": 4, "team": "SG Schwalbach/Ensdorf IV", "games": 4, "wins": 1, "draws": 0, "losses": 3, "mp": 6,  "bp": "9.0",  "our_team": false},
-        {"rank": 5, "team": "Rochade Saarlouis III",    "games": 4, "wins": 1, "draws": 0, "losses": 3, "mp": 6,  "bp": "7.0",  "our_team": false},
-        {"rank": 6, "team": "Riegelsberg IV",           "games": 4, "wins": 0, "draws": 0, "losses": 4, "mp": 4,  "bp": "12.0", "our_team": false}
+        {"rank": 1, "team": "Illingen II",              "games": 6, "wins": 5, "draws": 1, "losses": 0, "mp": 17, "bp": "36.0", "our_team": false},
+        {"rank": 2, "team": "Eppelborn III",            "games": 6, "wins": 4, "draws": 1, "losses": 1, "mp": 14, "bp": "31.5", "our_team": false},
+        {"rank": 3, "team": "SC Ostertal II",           "games": 6, "wins": 3, "draws": 1, "losses": 2, "mp": 12, "bp": "27.0", "our_team": true},
+        {"rank": 4, "team": "SG Schwalbach/Ensdorf IV", "games": 6, "wins": 2, "draws": 0, "losses": 4, "mp": 10, "bp": "17.5", "our_team": false},
+        {"rank": 5, "team": "Rochade Saarlouis III",    "games": 6, "wins": 2, "draws": 0, "losses": 4, "mp": 10, "bp": "13.0", "our_team": false},
+        {"rank": 6, "team": "Riegelsberg IV",           "games": 6, "wins": 0, "draws": 1, "losses": 5, "mp": 7,  "bp": "19.0", "our_team": false}
       ]
     }
   ],
